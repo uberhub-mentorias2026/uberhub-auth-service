@@ -9,7 +9,7 @@ import br.edu.iftm.uberhub_mentorias_auth_service.dto.*;
 import br.edu.iftm.uberhub_mentorias_auth_service.service.AuthService;
 
 @RestController
-@RequestMapping("/auth")
+@RequestMapping({"/auth", "/api/v1/auth"})
 public class AuthController {
     private final AuthService service;
 
