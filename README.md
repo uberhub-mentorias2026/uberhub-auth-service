@@ -2,12 +2,15 @@
 
 Microsserviço responsável pela **autenticação via Firebase Admin SDK**, **emissão e rotação de tokens JWT**, **gestão de contas e papéis (`ROLE_MENTEE`, `ROLE_MENTOR`, `ROLE_ADMIN`)** e **tokens FCM** da plataforma **UberHub Mentorias** (IFTM / UberHub).
 
+- **URL Base (Produção / Render):** `https://uberhub-auth-service.onrender.com`
+- **URL Base (Local):** `http://localhost:8081`
 - **Porta padrão:** `8081`
-- **URL Base local:** `http://localhost:8081`
 - **Banco MongoDB:** `uberhub_auth` (coleções: `credenciais` e `fcmTokens`)
 - **Guia de testes locais (Postman Mock):** [`docs/POSTMAN-TESTES.md`](docs/POSTMAN-TESTES.md)
 
-> Todos os endpoints abaixo aceitam o caminho **com ou sem** o prefixo `/api/v1` (compatível com chamadas diretas entre microsserviços ou via API Gateway `:8080`).
+> **Nota (Render Free):** após 15 minutos sem requisições, a instância entra em modo de hibernação e a primeira chamada pode levar ~30–50 segundos para responder; as chamadas seguintes respondem normalmente.
+>
+> Todos os endpoints abaixo aceitam o caminho **com ou sem** o prefixo `/api/v1` (compatível com chamadas diretas entre microsserviços ou via API Gateway `:8080`). Nos exemplos abaixo, substitua `http://localhost:8081` por `https://uberhub-auth-service.onrender.com` para testar diretamente no ambiente publicado.
 
 ---
 
