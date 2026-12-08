@@ -10,6 +10,7 @@ import java.util.Set;
 import static org.mockito.Mockito.*;
 import static org.assertj.core.api.Assertions.assertThat;
 import br.edu.iftm.uberhub_mentorias_auth_service.repository.CredencialRepository;
+import br.edu.iftm.uberhub_mentorias_auth_service.repository.FcmTokenRepository;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.test.context.bean.override.mockito.MockitoBean;
 import br.edu.iftm.uberhub_mentorias_auth_service.port.*;
@@ -17,6 +18,7 @@ import br.edu.iftm.uberhub_mentorias_auth_service.port.*;
 @SpringBootTest(properties = "spring.autoconfigure.exclude=org.springframework.boot.mongodb.autoconfigure.MongoAutoConfiguration,org.springframework.boot.data.mongodb.autoconfigure.DataMongoAutoConfiguration,org.springframework.boot.data.mongodb.autoconfigure.DataMongoRepositoriesAutoConfiguration")
 class UberhubMentoriasAuthServiceApplicationTests {
     @MockitoBean CredencialRepository credencialRepository;
+    @MockitoBean FcmTokenRepository fcmTokenRepository;
     @MockitoBean FirebaseIdentityVerifier identities;
     @MockitoBean UserAccountPort users;
     @MockitoBean UberHubSessionService sessions;
